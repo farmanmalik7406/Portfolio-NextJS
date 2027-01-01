@@ -21,6 +21,7 @@ import {
   liveShowcase,
   profile,
   repoFilters,
+  services,
   tickerItems,
   trustSignals,
   workflow,
@@ -31,12 +32,14 @@ import CopyEmailButton from './CopyEmailButton';
 import FlagshipShowcase from './FlagshipShowcase';
 import RepoArchive from './RepoArchive';
 import ScrollProgress from './ScrollProgress';
+import ServicesSection from './ServicesSection';
 import SystemsAccordion from './SystemsAccordion';
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
 const NAV_ITEMS = [
   { id: 'featured', label: 'Featured' },
+  { id: 'services', label: 'Services' },
   { id: 'systems', label: 'Systems' },
   { id: 'archive', label: 'GitHub' },
   { id: 'capabilities', label: 'Stack' },
@@ -574,6 +577,25 @@ function PortfolioPage() {
                 </article>
               ))}
             </div>
+          </div>
+        </section>
+
+        <section className="section" id="services">
+          <div className="container">
+            <div className="section-heading" data-reveal>
+              <div>
+                <p className="eyebrow">Services</p>
+                <h2>
+                  How I can <span className="serif-accent">help</span> your team.
+                </h2>
+              </div>
+              <p>
+                Available for focused builds, integration architecture, UI/motion redesigns, and
+                technical advisory — shipped with clean contracts and production reliability.
+              </p>
+            </div>
+
+            <ServicesSection items={services} />
           </div>
         </section>
 

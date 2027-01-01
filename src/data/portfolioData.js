@@ -126,6 +126,65 @@ export const liveShowcase = [
   },
 ];
 
+export const services = [
+  {
+    index: '01',
+    icon: FiLayers,
+    title: 'Full-Stack Web & Product Engineering',
+    tagline: 'Concept to production, end to end',
+    summary:
+      'Custom web applications, dashboards, and brand platforms engineered for fast load times, clean architecture, and long-term maintainability.',
+    deliverables: [
+      'React, Next.js, TypeScript, Angular & Vue frontends',
+      '.NET Core, Node.js, Express & Django REST APIs',
+      'Database design, auth (JWT / RBAC) & Vercel / cloud deployment',
+    ],
+    engagement: 'Fixed-scope builds · Retainers',
+  },
+  {
+    index: '02',
+    icon: FiServer,
+    title: 'Enterprise & API Integrations',
+    tagline: 'Connect legacy systems & clouds reliably',
+    summary:
+      'Bi-directional data pipelines and middleware orchestration that eliminate data drift, manual handoffs, and costly API quota overages.',
+    deliverables: [
+      'Salesforce CRM integrations & custom workflows',
+      'Dell Boomi pipelines & legacy AS400 synchronization',
+      'Smart pagination, suppression logic & quota containment',
+    ],
+    engagement: 'Architecture audits · Delivery',
+  },
+  {
+    index: '03',
+    icon: FiFigma,
+    title: 'Interactive UI, Motion & Canvas Systems',
+    tagline: 'Tactile interfaces that run at 60fps',
+    summary:
+      'Client-side product configurators, editorial brand websites, and accessible GSAP / scroll choreography that elevate perceived product quality.',
+    deliverables: [
+      'Fabric.js / Konva.js browser canvas configurators',
+      'GSAP ScrollTrigger, SplitText & Lenis motion systems',
+      'Reusable design systems with WCAG reduced-motion support',
+    ],
+    engagement: 'UI sprints · Redesigns',
+  },
+  {
+    index: '04',
+    icon: FiCpu,
+    title: 'AI Interfaces & Workflow Automation',
+    tagline: 'Practical AI & headless tooling',
+    summary:
+      'Interactive AI/NLP web sandboxes, Python automation scripts, and modular agent-skill tooling tailored to real team workflows.',
+    deliverables: [
+      'AI / NLP web frontends & streaming insight interfaces',
+      'Python CLI utilities & automated verification pipelines',
+      'Blender 5.3 / Git LFS / MCP studio automation setups',
+    ],
+    engagement: 'Prototypes · Custom tooling',
+  },
+];
+
 export const enterpriseSystems = [
   {
     index: '01',
